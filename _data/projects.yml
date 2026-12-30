@@ -1,0 +1,12 @@
+# PROJECTS
+# While this file has no entries, the Projects page shows "Projects will be posted here."
+#
+# To add a project: delete the "#" at the start of each line below and edit the text.
+# Keep the two-space indentation exactly. Put text in quotes if it contains a colon.
+#
+# - title: "Project name"
+#   status: in progress        # draft, in progress, or complete
+#   updated: "Dec 2026"        # optional; any text is fine
+#   summary: "One or two sentences: what it does and what it was checked against."
+#   pdf: "/files/project-writeup.pdf"    # optional; upload the PDF to the files/ folder first
+#   code: "https://github.com/kareemshamma/repo-name"    # optional

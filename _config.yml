@@ -1,0 +1,8 @@
+# Site settings. Edit the text after each colon.
+title: Kareem Shamma
+description: Physics undergraduate at UC Santa Barbara. Notes, projects and teaching materials.
+
+# Files that GitHub should NOT publish as pages.
+exclude:
+  - README.md
+  - index.html   # the old redirect to the Google Site; ignored now, safe to delete the file

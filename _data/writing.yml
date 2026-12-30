@@ -1,0 +1,18 @@
+# WRITING: notes and drafts. Entries appear in the order listed here.
+#
+# To add one: copy a whole block (from the "-" to the last line), paste it, edit the text.
+# status:  draft, in progress, or complete
+# updated: optional, any text
+# pdf:     "/files/your-file.pdf" after you upload the PDF to the files/ folder.
+#          Leave it as "" and no PDF link is shown.
+# code:    optional link, e.g. to a GitHub repository
+
+- title: "Geometry and Topology"
+  status: draft
+  summary: "Notes from a directed reading on differential geometry and its use in mathematical physics."
+  pdf: ""
+
+- title: "Elasticity"
+  status: draft
+  summary: "Notes on the theory of elasticity, with an eye toward applications to morphogenesis."
+  pdf: ""

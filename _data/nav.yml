@@ -1,0 +1,12 @@
+# The menu at the top of every page, in order.
+# To add a page: create a new .html file (copy writing.html) and add a block here.
+- title: Home
+  url: /
+- title: Projects
+  url: /projects/
+- title: Writing
+  url: /writing/
+- title: Teaching
+  url: /teaching/
+- title: CV
+  url: /files/Kareem_CV.pdf

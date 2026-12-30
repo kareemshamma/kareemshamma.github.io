@@ -1,0 +1,12 @@
+# TEACHING > SECTION SHEETS. Same format as writing.yml.
+# Replace the title and summary with the course and topic of each sheet.
+
+- title: "Section sheet 1"
+  status: complete
+  summary: "Course and topic to be added."
+  pdf: ""
+
+- title: "Section sheet 2"
+  status: complete
+  summary: "Course and topic to be added."
+  pdf: ""
