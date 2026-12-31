@@ -27,6 +27,7 @@ Entries appear in the order they are listed.
 1. In Overleaf, download the PDF.
 2. In this repository, open `files/`, choose Add file, then Upload files. Uploading a file with the same name replaces the old one.
 3. In the entry, set `pdf: "/files/your-file-name.pdf"`. Use hyphens instead of spaces in file names.
+   Include the `.pdf` extension and match the uploaded file's spelling, capitalization, and subfolders exactly.
 4. Change `status:` and `updated:` to match.
 
 ## Change the look

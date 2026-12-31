@@ -6,7 +6,7 @@
 <div class="entry-body">
 <h3>{{ item.title }}</h3>
 <p class="entry-summary">{{ item.summary }}</p>
-<p class="entry-links">{% if item.pdf and item.pdf != "" %}<a href="{{ item.pdf }}">PDF</a>{% endif %}{% if item.code and item.code != "" %}<a href="{{ item.code }}">Code</a>{% endif %}</p>
+<p class="entry-links">{% if item.pdf and item.pdf != "" %}<a href="{{ item.pdf | relative_url }}">PDF</a>{% endif %}{% if item.code and item.code != "" %}<a href="{{ item.code }}">Code</a>{% endif %}</p>
 </div>
 <p class="entry-meta"><em>{{ item.status }}</em>{% if item.updated and item.updated != "" %}<br>updated {{ item.updated }}{% endif %}</p>
 </article>

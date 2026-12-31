@@ -14,5 +14,5 @@
 
 - title: "Elasticity"
   status: draft
-  summary: "Notes on the theory of elasticity, with an eye toward applications to morphogenesis. The strain tensor $u_{ij}$ and \(\nabla\cdot\mathbf{\sigma} = 0\)."
+  summary: 'Notes on the theory of elasticity, with an eye toward applications to morphogenesis. The strain tensor $u_{ij}$ and \(\nabla\cdot\mathbf{\sigma} = 0\).'
   pdf: "/files/Elasticity.pdf"
