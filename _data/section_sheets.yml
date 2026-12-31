@@ -2,6 +2,6 @@
 # Replace the title and summary with the course and topic of each sheet.
 
 - title: "Original Section worksheet problems"
-  status: complete
+  status:
   summary: "I made some original problems while being the LA for Phys 23: Waves and Electrostatics. The TA Sophia Willis provided the TeX format and made minor edits."
   pdf: "/files/Sections/P23sections"
