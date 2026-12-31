@@ -10,9 +10,9 @@
 - title: "Geometry and Topology"
   status: draft
   summary: "Notes from a directed reading on differential geometry and its use in mathematical physics."
-  pdf: "files/Geo_and_Top.pdf"
+  pdf: "/files/Geo_and_Top.pdf"
 
 - title: "Elasticity"
   status: draft
   summary: "Notes on the theory of elasticity, with an eye toward applications to morphogenesis."
-  pdf: "files/Elasticity.pdf"
+  pdf: "/files/Elasticity.pdf"
